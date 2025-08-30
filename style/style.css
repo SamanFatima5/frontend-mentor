@@ -1,0 +1,110 @@
+* {
+    /* padding: 0; */
+    /* margin: 0; */
+    margin-top: 2rem;
+    background-color: hsl(330, 100%, 98%)
+}
+
+.wrapper {
+    /* padding: 0;
+    margin: 0; */
+    padding: 2rem 2rem;
+    background-color: white;
+    width: 45%;
+    border-radius: 1rem;
+    justify-self: center;
+}
+
+.omelette-image {
+    margin: 0;
+    width: 100%;
+    border-radius: 1rem;
+    justify-self: center;
+}
+
+.recipe-container {
+    background-color: white;
+    /* margin: 0; */
+    /* padding:0; */
+
+}
+
+.heading {
+    background-color: white;
+}
+
+.para {
+    background-color: white;
+}
+
+.pre-time {
+    padding: 2rem;
+    border-radius: 1rem;
+
+
+}
+
+.pre-lists {
+    /* margin: 0; */
+    /* padding: 0; */
+    padding: 0 2rem;
+
+}
+
+.pre-items {
+    height: 0;
+}
+
+.ingredients {
+    /* padding: 0; */
+    /* margin: 0; */
+    margin-top: 0;
+    background-color: white;
+
+}
+
+.lists {
+
+    background-color: white;
+    /* margin: 0; */
+    /* padding: 0; */
+    padding: 0 2rem;
+}
+
+.list-items {
+    background-color: white;
+    height: .5rem;
+    padding: .2rem 1rem;
+}
+
+.bold {
+    background-color: white;
+}
+
+.instructions {
+    background-color: white;
+}
+
+.inst-items {
+    padding: 0;
+    background-color: white;
+    height: .5rem;
+    width: 100%;
+}
+
+.Nutritions {
+    background-color: white;
+}
+
+.table {
+    background-color: white;
+    border-collapse: collapse;
+    width: 100%;
+
+}
+
+.tbl-items {
+    background-color: white;
+    border-bottom: 1px solid gray;
+    padding: 1rem;
+}
